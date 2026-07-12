@@ -1,0 +1,33 @@
+# ── General ──
+invalid_param_type=Parameter '{param}' must be {expected}, got {got}.
+invalid_strategy=strategy must be 'shortest' or 'optimal', got '{got}'.
+invalid_exploration_rate=exploration_rate must be between 0.0 and 1.0, got {got}.
+
+# ── Start ──
+invalid_start_type=start must be {expected}, got {got}.
+invalid_start_length=start must have {expected} elements, got {got}.
+invalid_start_coords_type=start coordinates must be int, got {got}.
+invalid_start_out_of_bounds=start ({row}, {col}) is out of bounds. Map size: {max_row}x{max_col} (0-indexed).
+invalid_start_blocked=start ({row}, {col}) is on an obstacle.
+
+# ── Goal ──
+invalid_goal_type=goal must be {expected}, got {got}.
+invalid_goal_length=goal must have {expected} elements, got {got}.
+invalid_goal_coords_type=goal coordinates must be int, got {got}.
+invalid_goal_out_of_bounds=goal ({row}, {col}) is out of bounds. Map size: {max_row}x{max_col} (0-indexed).
+invalid_goal_blocked=goal ({row}, {col}) is on an obstacle.
+
+# ── No Path ──
+no_path_found=No path found from ({s_row}, {s_col}) to ({g_row}, {g_col}).
+
+# ── Console Output ──
+console_start=SlimeMold ({s_row}, {s_col}) → ({g_row}, {g_col})  strategy: {strategy}  total steps: {total}
+console_separator=────────────────────────────────────────
+console_step=  step {index}/{total}  |  ({row}, {col})  |  remaining {remaining}
+console_done=done  total steps: {total}  strategy: {strategy}
+console_no_path=no path
+console_rich_step=  ● step {index}/{total}  |  ({row}, {col})  |  remaining {remaining}   {bar}
+console_rich_done=  ✓ done  total steps: {total}  strategy: {strategy}
+console_rich_no_path=  ✗ no path
+console_plain_start={start} → {goal}  strategy={strategy}  total={total} steps
+console_plain_done=✓ done  steps={total}  strategy={strategy}

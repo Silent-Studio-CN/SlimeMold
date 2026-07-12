@@ -1,0 +1,33 @@
+# ── 通用 ──
+invalid_param_type=参数 '{param}' 必须是 {expected}，实际收到 {got}。
+invalid_strategy=strategy 只能是 'shortest' 或 'optimal'，收到 '{got}'。
+invalid_exploration_rate=exploration_rate 必须在 0.0~1.0 之间，收到 {got}。
+
+# ── 起点 ──
+invalid_start_type=start 必须是 {expected}，实际收到 {got}。
+invalid_start_length=start 必须有 {expected} 个元素，实际有 {got} 个。
+invalid_start_coords_type=start 坐标必须是 int 类型，实际收到 {got}。
+invalid_start_out_of_bounds=起点 ({row}, {col}) 超出地图边界。地图尺寸: {max_row}x{max_col}（索引从0开始）。
+invalid_start_blocked=起点 ({row}, {col}) 落在障碍物上。
+
+# ── 终点 ──
+invalid_goal_type=goal 必须是 {expected}，实际收到 {got}。
+invalid_goal_length=goal 必须有 {expected} 个元素，实际有 {got} 个。
+invalid_goal_coords_type=goal 坐标必须是 int 类型，实际收到 {got}。
+invalid_goal_out_of_bounds=终点 ({row}, {col}) 超出地图边界。地图尺寸: {max_row}x{max_col}（索引从0开始）。
+invalid_goal_blocked=终点 ({row}, {col}) 落在障碍物上。
+
+# ── 无路径 ──
+no_path_found=从 ({s_row}, {s_col}) 到 ({g_row}, {g_col}) 未找到路径。
+
+# ── 控制台输出 ──
+console_start=SlimeMold ({s_row}, {s_col}) → ({g_row}, {g_col})  策略: {strategy}  总步数: {total}
+console_separator=────────────────────────────────────────
+console_step=步 {index}/{total}  |  ({row}, {col})  |  剩余 {remaining}
+console_done=完成  总步数: {total}  策略: {strategy}
+console_no_path=无可行路径
+console_rich_step=  ● 步 {index}/{total}  |  ({row}, {col})  |  剩余 {remaining}   {bar}
+console_rich_done=  ✓ 完成  总步数: {total}  策略: {strategy}
+console_rich_no_path=  ✗ 无可行路径
+console_plain_start={start} → {goal}  strategy={strategy}  total={total} steps
+console_plain_done=✓ done  steps={total}  strategy={strategy}
