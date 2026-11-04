@@ -40,10 +40,10 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/Silent-Studio-CN/SlimeMold"
-Documentation = "https://github.com/Silent-Studio-CN/SlimeMold#readme"
-Repository = "https://github.com/Silent-Studio-CN/SlimeMold.git"
-Issues = "https://github.com/Silent-Studio-CN/SlimeMold/issues"
+Homepage = "https://github.com/SilentCodeTeams/SlimeMold"
+Documentation = "https://github.com/SilentCodeTeams/SlimeMold#readme"
+Repository = "https://github.com/SilentCodeTeams/SlimeMold.git"
+Issues = "https://github.com/SilentCodeTeams/SlimeMold/issues"
 
 [project.optional-dependencies]
 view = ["PySide6>=6.5"]
